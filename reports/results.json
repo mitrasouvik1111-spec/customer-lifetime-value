@@ -1,0 +1,169 @@
+{
+  "lines": 406789,
+  "customers": 4334,
+  "purchase_days": 16612,
+  "rfm": {
+    "Champions": {
+      "customers": 986,
+      "cust_share": 0.228,
+      "rev_share": 0.677
+    },
+    "Loyal": {
+      "customers": 816,
+      "cust_share": 0.188,
+      "rev_share": 0.148
+    },
+    "New / promising": {
+      "customers": 172,
+      "cust_share": 0.04,
+      "rev_share": 0.004
+    },
+    "Needs attention": {
+      "customers": 626,
+      "cust_share": 0.144,
+      "rev_share": 0.027
+    },
+    "At risk (high value)": {
+      "customers": 549,
+      "cust_share": 0.127,
+      "rev_share": 0.097
+    },
+    "Hibernating": {
+      "customers": 1185,
+      "cust_share": 0.273,
+      "rev_share": 0.046
+    }
+  },
+  "bgnbd": {
+    "r": 0.7405,
+    "alpha": 9.1452,
+    "a": 0.0001,
+    "b": 301149.86
+  },
+  "holdout": {
+    "cal_customers": 2959,
+    "hold_weeks": 23.1,
+    "actual_total": 6372,
+    "pred_total": 5545.0,
+    "naive_total": 5066.0,
+    "mae_model": 1.355,
+    "mae_naive": 1.396,
+    "spearman_model": 0.531,
+    "spearman_naive": 0.541,
+    "top20_capture_model": 0.517,
+    "top20_capture_naive": 0.515,
+    "share_zero_actual": 0.329,
+    "cum_actual_end": 11137,
+    "cum_pred_end": 9958,
+    "dropout_prob_per_purchase": 0.0
+  },
+  "clv": {
+    "bgnbd_full": {
+      "r": 0.8268,
+      "alpha": 9.9727,
+      "a": 0.0,
+      "b": 4.1727
+    },
+    "gamma_gamma": {
+      "p": 2.1083,
+      "q": 3.5927,
+      "gamma": 506.6252
+    },
+    "total_12m": 8905305.0,
+    "median": 1090.0,
+    "top10_share": 0.489,
+    "top20_share": 0.621,
+    "bottom50_share": 0.158
+  },
+  "clv_by_segment": {
+    "Champions": {
+      "clv_share": 0.587,
+      "clv_median": 2732.438
+    },
+    "Loyal": {
+      "clv_share": 0.165,
+      "clv_median": 1442.112
+    },
+    "New / promising": {
+      "clv_share": 0.027,
+      "clv_median": 1400.311
+    },
+    "Needs attention": {
+      "clv_share": 0.075,
+      "clv_median": 1017.804
+    },
+    "At risk (high value)": {
+      "clv_share": 0.079,
+      "clv_median": 1013.165
+    },
+    "Hibernating": {
+      "clv_share": 0.066,
+      "clv_median": 447.437
+    }
+  },
+  "comeback": [
+    {
+      "group": "Repeat buyers, last seen < 4 weeks ago",
+      "customers": 732,
+      "came_back": 0.885,
+      "actual_purchases": 3297,
+      "model_predicted": 2783.0,
+      "run_rate_predicted": 3485.0
+    },
+    {
+      "group": "Repeat buyers, 4-12 weeks",
+      "customers": 583,
+      "came_back": 0.818,
+      "actual_purchases": 1376,
+      "model_predicted": 1216.0,
+      "run_rate_predicted": 1273.0
+    },
+    {
+      "group": "Repeat buyers, 12-20 weeks",
+      "customers": 157,
+      "came_back": 0.732,
+      "actual_purchases": 259,
+      "model_predicted": 247.0,
+      "run_rate_predicted": 230.0
+    },
+    {
+      "group": "Repeat buyers, 20+ weeks",
+      "customers": 71,
+      "came_back": 0.493,
+      "actual_purchases": 80,
+      "model_predicted": 92.0,
+      "run_rate_predicted": 78.0
+    },
+    {
+      "group": "One-time buyers, bought < 8 weeks ago",
+      "customers": 420,
+      "came_back": 0.595,
+      "actual_purchases": 522,
+      "model_predicted": 564.0,
+      "run_rate_predicted": 0.0
+    },
+    {
+      "group": "One-time buyers, 8-16 weeks ago",
+      "customers": 385,
+      "came_back": 0.468,
+      "actual_purchases": 327,
+      "model_predicted": 313.0,
+      "run_rate_predicted": 0.0
+    },
+    {
+      "group": "One-time buyers, 16+ weeks ago",
+      "customers": 611,
+      "came_back": 0.458,
+      "actual_purchases": 511,
+      "model_predicted": 330.0,
+      "run_rate_predicted": 0.0
+    }
+  ],
+  "one_time_buyers": {
+    "customers": 1416,
+    "came_back": 0.501,
+    "actual_purchases": 1360,
+    "model_predicted": 1206.0,
+    "run_rate_predicted": 0
+  }
+}

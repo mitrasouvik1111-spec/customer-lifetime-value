@@ -1,0 +1,7 @@
+segment,customers,revenue,recency_days,purchases,cust_share,rev_share
+Champions,986,5730558.29,11.0,7.0,0.228,0.677
+Loyal,816,1255725.271,37.0,3.0,0.188,0.148
+New / promising,172,35307.1,19.5,1.0,0.04,0.004
+Needs attention,626,230716.28,41.0,1.0,0.144,0.027
+At risk (high value),549,821620.392,122.0,3.0,0.127,0.097
+Hibernating,1185,388557.471,215.0,1.0,0.273,0.046

@@ -1,0 +1,8 @@
+group,customers,came_back,actual_purchases,model_predicted,run_rate_predicted
+"Repeat buyers, last seen < 4 weeks ago",732,0.885,3297,2783.0,3485.0
+"Repeat buyers, 4-12 weeks",583,0.818,1376,1216.0,1273.0
+"Repeat buyers, 12-20 weeks",157,0.732,259,247.0,230.0
+"Repeat buyers, 20+ weeks",71,0.493,80,92.0,78.0
+"One-time buyers, bought < 8 weeks ago",420,0.595,522,564.0,0.0
+"One-time buyers, 8-16 weeks ago",385,0.468,327,313.0,0.0
+"One-time buyers, 16+ weeks ago",611,0.458,511,330.0,0.0
